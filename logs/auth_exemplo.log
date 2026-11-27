@@ -1,0 +1,89 @@
+Nov 27 08:02:10 servidor sshd[6305]: Accepted password for edjair from 192.0.2.10 port 34943 ssh2
+Nov 27 08:03:58 servidor sshd[9313]: Failed password for joao from 192.0.2.30 port 37035 ssh2
+Nov 27 09:15:40 servidor sshd[7468]: Accepted password for edjair from 192.0.2.10 port 51329 ssh2
+Nov 27 09:40:05 servidor sshd[1791]: Failed password for maria from 192.0.2.20 port 32373 ssh2
+Nov 27 09:40:19 servidor sshd[9779]: Failed password for maria from 192.0.2.20 port 33084 ssh2
+Nov 27 09:40:41 servidor sshd[6991]: Accepted password for maria from 192.0.2.20 port 49096 ssh2
+Nov 27 10:15:00 servidor sshd[3028]: Failed password for invalid user oracle from 203.0.113.45 port 37315 ssh2
+Nov 27 10:15:01 servidor sshd[2013]: Failed password for invalid user oracle from 203.0.113.45 port 48910 ssh2
+Nov 27 10:15:03 servidor sshd[7499]: Failed password for invalid user oracle from 203.0.113.45 port 31624 ssh2
+Nov 27 10:15:04 servidor sshd[1763]: Failed password for invalid user admin from 203.0.113.45 port 48240 ssh2
+Nov 27 10:15:06 servidor sshd[5744]: Failed password for invalid user admin from 203.0.113.45 port 43734 ssh2
+Nov 27 10:15:07 servidor sshd[9858]: Failed password for invalid user admin from 203.0.113.45 port 33859 ssh2
+Nov 27 10:15:09 servidor sshd[6054]: Failed password for invalid user oracle from 203.0.113.45 port 48358 ssh2
+Nov 27 10:15:10 servidor sshd[2688]: Failed password for invalid user admin from 203.0.113.45 port 49057 ssh2
+Nov 27 10:15:12 servidor sshd[4078]: Failed password for invalid user oracle from 203.0.113.45 port 42202 ssh2
+Nov 27 10:15:13 servidor sshd[9974]: Failed password for root from 203.0.113.45 port 53334 ssh2
+Nov 27 10:15:15 servidor sshd[1976]: Failed password for root from 203.0.113.45 port 50283 ssh2
+Nov 27 10:15:16 servidor sshd[9133]: Failed password for invalid user admin from 203.0.113.45 port 52295 ssh2
+Nov 27 10:15:18 servidor sshd[8005]: Failed password for invalid user oracle from 203.0.113.45 port 55468 ssh2
+Nov 27 10:15:19 servidor sshd[8628]: Failed password for invalid user test from 203.0.113.45 port 49187 ssh2
+Nov 27 10:15:21 servidor sshd[6924]: Failed password for invalid user ubuntu from 203.0.113.45 port 39822 ssh2
+Nov 27 10:15:22 servidor sshd[3945]: Failed password for invalid user admin from 203.0.113.45 port 52904 ssh2
+Nov 27 10:15:24 servidor sshd[2341]: Failed password for invalid user admin from 203.0.113.45 port 48822 ssh2
+Nov 27 10:15:25 servidor sshd[9604]: Failed password for invalid user test from 203.0.113.45 port 46223 ssh2
+Nov 27 10:15:27 servidor sshd[8353]: Failed password for invalid user test from 203.0.113.45 port 39435 ssh2
+Nov 27 10:15:28 servidor sshd[2199]: Failed password for invalid user oracle from 203.0.113.45 port 33868 ssh2
+Nov 27 10:15:30 servidor sshd[7850]: Failed password for invalid user oracle from 203.0.113.45 port 35405 ssh2
+Nov 27 10:15:31 servidor sshd[3490]: Failed password for invalid user test from 203.0.113.45 port 46022 ssh2
+Nov 27 10:15:33 servidor sshd[1642]: Failed password for invalid user ubuntu from 203.0.113.45 port 51896 ssh2
+Nov 27 10:15:34 servidor sshd[6140]: Failed password for root from 203.0.113.45 port 41145 ssh2
+Nov 27 10:15:36 servidor sshd[9137]: Failed password for invalid user test from 203.0.113.45 port 49002 ssh2
+Nov 27 10:15:37 servidor sshd[2126]: Failed password for invalid user ubuntu from 203.0.113.45 port 57524 ssh2
+Nov 27 10:15:39 servidor sshd[5422]: Failed password for root from 203.0.113.45 port 45535 ssh2
+Nov 27 10:15:40 servidor sshd[1994]: Failed password for root from 203.0.113.45 port 53958 ssh2
+Nov 27 10:15:42 servidor sshd[8301]: Failed password for invalid user test from 203.0.113.45 port 39325 ssh2
+Nov 27 10:15:43 servidor sshd[6685]: Failed password for invalid user ubuntu from 203.0.113.45 port 30739 ssh2
+Nov 27 10:15:45 servidor sshd[6823]: Failed password for invalid user ubuntu from 203.0.113.45 port 35506 ssh2
+Nov 27 10:15:46 servidor sshd[2918]: Failed password for invalid user oracle from 203.0.113.45 port 46177 ssh2
+Nov 27 10:15:48 servidor sshd[4575]: Failed password for root from 203.0.113.45 port 55173 ssh2
+Nov 27 10:15:49 servidor sshd[3119]: Failed password for invalid user test from 203.0.113.45 port 54194 ssh2
+Nov 27 10:15:51 servidor sshd[7519]: Failed password for invalid user admin from 203.0.113.45 port 42810 ssh2
+Nov 27 10:15:52 servidor sshd[2320]: Failed password for invalid user ubuntu from 203.0.113.45 port 35451 ssh2
+Nov 27 10:15:54 servidor sshd[7580]: Failed password for invalid user ubuntu from 203.0.113.45 port 48004 ssh2
+Nov 27 10:15:55 servidor sshd[3243]: Failed password for invalid user test from 203.0.113.45 port 56846 ssh2
+Nov 27 10:15:57 servidor sshd[5561]: Failed password for invalid user ubuntu from 203.0.113.45 port 53147 ssh2
+Nov 27 10:15:58 servidor sshd[6878]: Failed password for invalid user ubuntu from 203.0.113.45 port 52371 ssh2
+Nov 27 11:02:05 servidor sshd[8104]: Failed password for joao from 192.0.2.30 port 43702 ssh2
+Nov 27 12:30:00 servidor sshd[4780]: Failed password for invalid user postgres from 198.51.100.23 port 34945 ssh2
+Nov 27 12:30:05 servidor sshd[3887]: Failed password for root from 198.51.100.23 port 34957 ssh2
+Nov 27 12:30:10 servidor sshd[4822]: Failed password for invalid user pi from 198.51.100.23 port 30395 ssh2
+Nov 27 12:30:15 servidor sshd[3987]: Failed password for invalid user postgres from 198.51.100.23 port 38609 ssh2
+Nov 27 12:30:20 servidor sshd[1067]: Failed password for invalid user user from 198.51.100.23 port 34773 ssh2
+Nov 27 12:30:25 servidor sshd[9758]: Failed password for invalid user postgres from 198.51.100.23 port 42099 ssh2
+Nov 27 12:30:30 servidor sshd[3056]: Failed password for invalid user user from 198.51.100.23 port 52626 ssh2
+Nov 27 12:30:35 servidor sshd[8481]: Failed password for root from 198.51.100.23 port 59475 ssh2
+Nov 27 12:30:40 servidor sshd[7521]: Failed password for invalid user postgres from 198.51.100.23 port 43073 ssh2
+Nov 27 12:30:45 servidor sshd[2696]: Failed password for invalid user postgres from 198.51.100.23 port 45778 ssh2
+Nov 27 12:30:50 servidor sshd[2019]: Failed password for invalid user postgres from 198.51.100.23 port 36245 ssh2
+Nov 27 12:30:55 servidor sshd[4420]: Failed password for root from 198.51.100.23 port 44438 ssh2
+Nov 27 12:31:00 servidor sshd[2801]: Failed password for invalid user pi from 198.51.100.23 port 41142 ssh2
+Nov 27 12:31:05 servidor sshd[2677]: Failed password for root from 198.51.100.23 port 30007 ssh2
+Nov 27 12:31:10 servidor sshd[9791]: Failed password for invalid user pi from 198.51.100.23 port 33324 ssh2
+Nov 27 12:31:15 servidor sshd[1417]: Failed password for invalid user user from 198.51.100.23 port 32304 ssh2
+Nov 27 12:31:20 servidor sshd[7164]: Failed password for invalid user pi from 198.51.100.23 port 34867 ssh2
+Nov 27 12:31:25 servidor sshd[6691]: Failed password for invalid user user from 198.51.100.23 port 49735 ssh2
+Nov 27 12:31:30 servidor sshd[8768]: Failed password for invalid user user from 198.51.100.23 port 34025 ssh2
+Nov 27 12:31:35 servidor sshd[8996]: Failed password for root from 198.51.100.23 port 45269 ssh2
+Nov 27 12:31:40 servidor sshd[8927]: Failed password for invalid user postgres from 198.51.100.23 port 40218 ssh2
+Nov 27 12:31:45 servidor sshd[3361]: Failed password for root from 198.51.100.23 port 33348 ssh2
+Nov 27 12:31:50 servidor sshd[5337]: Failed password for invalid user user from 198.51.100.23 port 45683 ssh2
+Nov 27 12:31:55 servidor sshd[9459]: Failed password for invalid user pi from 198.51.100.23 port 30756 ssh2
+Nov 27 12:32:00 servidor sshd[9654]: Failed password for invalid user pi from 198.51.100.23 port 41853 ssh2
+Nov 27 13:05:03 servidor sshd[7955]: Accepted password for edjair from 192.0.2.10 port 31936 ssh2
+Nov 27 14:45:10 servidor sshd[3401]: Failed password for invalid user admin from 203.0.113.99 port 52612 ssh2
+Nov 27 14:45:14 servidor sshd[9899]: Failed password for invalid user admin from 203.0.113.99 port 59954 ssh2
+Nov 27 14:45:18 servidor sshd[1443]: Failed password for invalid user admin from 203.0.113.99 port 54842 ssh2
+Nov 27 14:45:22 servidor sshd[9652]: Failed password for invalid user admin from 203.0.113.99 port 39767 ssh2
+Nov 27 14:45:26 servidor sshd[2491]: Failed password for invalid user admin from 203.0.113.99 port 52812 ssh2
+Nov 27 14:45:30 servidor sshd[5278]: Failed password for invalid user admin from 203.0.113.99 port 46986 ssh2
+Nov 27 14:45:34 servidor sshd[7008]: Failed password for invalid user admin from 203.0.113.99 port 59761 ssh2
+Nov 27 14:45:38 servidor sshd[3736]: Failed password for invalid user admin from 203.0.113.99 port 41655 ssh2
+Nov 27 14:45:42 servidor sshd[4650]: Failed password for invalid user admin from 203.0.113.99 port 47451 ssh2
+Nov 27 14:45:46 servidor sshd[9873]: Failed password for invalid user admin from 203.0.113.99 port 55528 ssh2
+Nov 27 14:45:50 servidor sshd[9236]: Failed password for invalid user admin from 203.0.113.99 port 40802 ssh2
+Nov 27 14:45:54 servidor sshd[4654]: Failed password for invalid user admin from 203.0.113.99 port 50094 ssh2
+Nov 27 14:45:58 servidor sshd[4197]: Failed password for invalid user admin from 203.0.113.99 port 56413 ssh2
+Nov 27 14:46:02 servidor sshd[4922]: Failed password for invalid user admin from 203.0.113.99 port 56815 ssh2
+Nov 27 14:46:06 servidor sshd[7564]: Failed password for invalid user admin from 203.0.113.99 port 54244 ssh2
+Nov 27 15:04:15 servidor sshd[2486]: Failed password for joao from 192.0.2.30 port 48056 ssh2
